@@ -83,7 +83,7 @@ Completed - 1 of 1 episodes
 
 <td align="right">
 
-<img src="https://cdn.myanimelist.net/images/anime/5/76233.jpg" width="120"/>
+<img src="https://via.placeholder.com/120x170?text=No+Image" width="120"/>
 
 </td>
 </tr>
