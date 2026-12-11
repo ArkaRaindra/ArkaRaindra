@@ -75,15 +75,15 @@ Beyond coding, I'm passionate about:
 <tr>
 <td width="75%">
 
-## [Steel Ball Run: JoJo no Kimyou na Bouken](https://myanimelist.net/anime/61469/Steel_Ball_Run__JoJo_no_Kimyou_na_Bouken)
+## [Yahari Ore no Seishun Love Comedy wa Machigatteiru. Kan: Dakara, Shishunki wa Owarazu ni, Seishun wa Tsuzuiteiku.](https://myanimelist.net/anime/46431/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru_Kan__Dakara_Shishunki_wa_Owarazu_ni_Seishun_wa_Tsuzuiteiku)
 
-Watching - 12 of ? episodes
+Completed - 1 of 1 episodes
 
 </td>
 
 <td align="right">
 
-<img src="https://cdn.myanimelist.net/images/anime/1065/158884.jpg" width="120"/>
+<img src="https://cdn.myanimelist.net/images/anime/1334/132921.jpg" width="120"/>
 
 </td>
 </tr>
@@ -95,15 +95,15 @@ Watching - 12 of ? episodes
 <tr>
 <td width="75%">
 
-## [Ranma ½ (2024) 3rd Season](https://myanimelist.net/anime/63801/Ranma_½_2024_3rd_Season)
+## [Yahari Ore no Seishun Love Comedy wa Machigatteiru. Zoku OVA](https://myanimelist.net/anime/33161/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru_Zoku_OVA)
 
-Watching - 10 of ? episodes
+Completed - 1 of 1 episodes
 
 </td>
 
 <td align="right">
 
-<img src="https://cdn.myanimelist.net/images/anime/1939/159199.jpg" width="120"/>
+<img src="https://cdn.myanimelist.net/images/anime/13/84052.jpg" width="120"/>
 
 </td>
 </tr>
@@ -115,15 +115,15 @@ Watching - 10 of ? episodes
 <tr>
 <td width="75%">
 
-## [Seitokai ni mo Ana wa Aru!](https://myanimelist.net/anime/61578/Seitokai_ni_mo_Ana_wa_Aru)
+## [Yahari Ore no Seishun Love Comedy wa Machigatteiru. OVA](https://myanimelist.net/anime/18753/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru_OVA)
 
-Watching - 9 of 12 episodes
+Completed - 1 of 1 episodes
 
 </td>
 
 <td align="right">
 
-<img src="https://cdn.myanimelist.net/images/anime/1877/160134.jpg" width="120"/>
+<img src="https://cdn.myanimelist.net/images/anime/9/54831.jpg" width="120"/>
 
 </td>
 </tr>
@@ -135,15 +135,15 @@ Watching - 9 of 12 episodes
 <tr>
 <td width="75%">
 
-## [Ore no Imouto ga Konnani Kawaii Wake ga Nai. Specials](https://myanimelist.net/anime/18857/Ore_no_Imouto_ga_Konnani_Kawaii_Wake_ga_Nai_Specials)
+## [Yahari Ore no Seishun Love Comedy wa Machigatteiru. Kan](https://myanimelist.net/anime/39547/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru_Kan)
 
-Completed - 3 of 3 episodes
+Completed - 12 of 12 episodes
 
 </td>
 
 <td align="right">
 
-<img src="https://cdn.myanimelist.net/images/anime/1314/129575.jpg" width="120"/>
+<img src="https://cdn.myanimelist.net/images/anime/1958/107912.jpg" width="120"/>
 
 </td>
 </tr>
@@ -155,7 +155,7 @@ Completed - 3 of 3 episodes
 <tr>
 <td width="75%">
 
-## [Ore no Imouto ga Konnani Kawaii Wake ga Nai.](https://myanimelist.net/anime/13659/Ore_no_Imouto_ga_Konnani_Kawaii_Wake_ga_Nai)
+## [Yahari Ore no Seishun Love Comedy wa Machigatteiru. Zoku](https://myanimelist.net/anime/23847/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru_Zoku)
 
 Completed - 13 of 13 episodes
 
@@ -163,7 +163,7 @@ Completed - 13 of 13 episodes
 
 <td align="right">
 
-<img src="https://cdn.myanimelist.net/images/anime/1325/100406.jpg" width="120"/>
+<img src="https://cdn.myanimelist.net/images/anime/11/75376.jpg" width="120"/>
 
 </td>
 </tr>
