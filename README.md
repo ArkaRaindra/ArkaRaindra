@@ -75,6 +75,26 @@ Beyond coding, I'm passionate about:
 <tr>
 <td width="75%">
 
+## [Kore Kaite Shine](https://myanimelist.net/anime/61280/Kore_Kaite_Shine)
+
+Completed - 12 of 12 episodes
+
+</td>
+
+<td align="right">
+
+<img src="https://cdn.myanimelist.net/images/anime/1649/154997.jpg" width="120"/>
+
+</td>
+</tr>
+</table>
+
+
+
+<table>
+<tr>
+<td width="75%">
+
 ## [Seitokai ni mo Ana wa Aru!](https://myanimelist.net/anime/61578/Seitokai_ni_mo_Ana_wa_Aru)
 
 Watching - 10 of 12 episodes
@@ -144,26 +164,6 @@ Completed - 1 of 1 episodes
 <td align="right">
 
 <img src="https://cdn.myanimelist.net/images/anime/13/84052.jpg" width="120"/>
-
-</td>
-</tr>
-</table>
-
-
-
-<table>
-<tr>
-<td width="75%">
-
-## [Yahari Ore no Seishun Love Comedy wa Machigatteiru. OVA](https://myanimelist.net/anime/18753/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru_OVA)
-
-Completed - 1 of 1 episodes
-
-</td>
-
-<td align="right">
-
-<img src="https://cdn.myanimelist.net/images/anime/9/54831.jpg" width="120"/>
 
 </td>
 </tr>
