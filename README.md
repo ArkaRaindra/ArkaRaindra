@@ -97,7 +97,7 @@ Watching - 10 of 12 episodes
 
 ## [Ranma ½ (2024) 3rd Season](https://myanimelist.net/anime/63801/Ranma_½_2024_3rd_Season)
 
-Watching - 11 of ? episodes
+Watching - 11 of 12 episodes
 
 </td>
 
