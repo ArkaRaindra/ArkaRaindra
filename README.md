@@ -75,6 +75,26 @@ Beyond coding, I'm passionate about:
 <tr>
 <td width="75%">
 
+## [Ranma ½ (2024) 3rd Season](https://myanimelist.net/anime/63801/Ranma_½_2024_3rd_Season)
+
+Completed - 12 of 12 episodes
+
+</td>
+
+<td align="right">
+
+<img src="https://cdn.myanimelist.net/images/anime/1939/159199.jpg" width="120"/>
+
+</td>
+</tr>
+</table>
+
+
+
+<table>
+<tr>
+<td width="75%">
+
 ## [Kore Kaite Shine](https://myanimelist.net/anime/61280/Kore_Kaite_Shine)
 
 Completed - 12 of 12 episodes
@@ -104,26 +124,6 @@ Watching - 10 of 12 episodes
 <td align="right">
 
 <img src="https://cdn.myanimelist.net/images/anime/1877/160134.jpg" width="120"/>
-
-</td>
-</tr>
-</table>
-
-
-
-<table>
-<tr>
-<td width="75%">
-
-## [Ranma ½ (2024) 3rd Season](https://myanimelist.net/anime/63801/Ranma_½_2024_3rd_Season)
-
-Watching - 11 of 12 episodes
-
-</td>
-
-<td align="right">
-
-<img src="https://cdn.myanimelist.net/images/anime/1939/159199.jpg" width="120"/>
 
 </td>
 </tr>
