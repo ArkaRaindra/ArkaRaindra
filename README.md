@@ -75,6 +75,26 @@ Beyond coding, I'm passionate about:
 <tr>
 <td width="75%">
 
+## [Kill la Kill Specials](https://myanimelist.net/anime/21659/Kill_la_Kill_Specials)
+
+Completed - 2 of 2 episodes
+
+</td>
+
+<td align="right">
+
+<img src="https://cdn.myanimelist.net/images/anime/1964/122317.jpg" width="120"/>
+
+</td>
+</tr>
+</table>
+
+
+
+<table>
+<tr>
+<td width="75%">
+
 ## [Ranma ½ (2024) 3rd Season](https://myanimelist.net/anime/63801/Ranma_½_2024_3rd_Season)
 
 Completed - 12 of 12 episodes
@@ -144,26 +164,6 @@ Completed - 1 of 1 episodes
 <td align="right">
 
 <img src="https://cdn.myanimelist.net/images/anime/1334/132921.jpg" width="120"/>
-
-</td>
-</tr>
-</table>
-
-
-
-<table>
-<tr>
-<td width="75%">
-
-## [Yahari Ore no Seishun Love Comedy wa Machigatteiru. Zoku OVA](https://myanimelist.net/anime/33161/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru_Zoku_OVA)
-
-Completed - 1 of 1 episodes
-
-</td>
-
-<td align="right">
-
-<img src="https://cdn.myanimelist.net/images/anime/13/84052.jpg" width="120"/>
 
 </td>
 </tr>
