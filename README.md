@@ -83,7 +83,7 @@ Completed - 12 of 12 episodes
 
 <td align="right">
 
-<img src="https://cdn.myanimelist.net/images/anime/1877/160134.jpg" width="120"/>
+<img src="https://cdn.myanimelist.net/images/anime/1810/159933.jpg" width="120"/>
 
 </td>
 </tr>
