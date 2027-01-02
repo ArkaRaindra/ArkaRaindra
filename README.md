@@ -75,6 +75,26 @@ Beyond coding, I'm passionate about:
 <tr>
 <td width="75%">
 
+## [Monogatari Series: Off & Monster Season - Wazamonogatari: Karen Ogre](https://myanimelist.net/anime/61968/Monogatari_Series__Off___Monster_Season_-_Wazamonogatari__Karen_Ogre)
+
+Completed - 2 of 2 episodes
+
+</td>
+
+<td align="right">
+
+<img src="https://cdn.myanimelist.net/images/anime/1484/161413.jpg" width="120"/>
+
+</td>
+</tr>
+</table>
+
+
+
+<table>
+<tr>
+<td width="75%">
+
 ## [Seitokai ni mo Ana wa Aru!](https://myanimelist.net/anime/61578/Seitokai_ni_mo_Ana_wa_Aru)
 
 Completed - 12 of 12 episodes
@@ -144,26 +164,6 @@ Completed - 12 of 12 episodes
 <td align="right">
 
 <img src="https://cdn.myanimelist.net/images/anime/1649/154997.jpg" width="120"/>
-
-</td>
-</tr>
-</table>
-
-
-
-<table>
-<tr>
-<td width="75%">
-
-## [Yahari Ore no Seishun Love Comedy wa Machigatteiru. Kan: Dakara, Shishunki wa Owarazu ni, Seishun wa Tsuzuiteiku.](https://myanimelist.net/anime/46431/Yahari_Ore_no_Seishun_Love_Comedy_wa_Machigatteiru_Kan__Dakara_Shishunki_wa_Owarazu_ni_Seishun_wa_Tsuzuiteiku)
-
-Completed - 1 of 1 episodes
-
-</td>
-
-<td align="right">
-
-<img src="https://cdn.myanimelist.net/images/anime/1334/132921.jpg" width="120"/>
 
 </td>
 </tr>
